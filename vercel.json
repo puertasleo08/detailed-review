@@ -1,4 +1,86 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/blog-ai-content-creation-workflows",
+      "destination": "/blog/ai-content-creation-workflows",
+      "permanent": true
+    },
+    {
+      "source": "/blog-ai-lead-scoring-models",
+      "destination": "/blog/ai-lead-scoring-models",
+      "permanent": true
+    },
+    {
+      "source": "/blog-ai-saas-tech-stack-solo-founders",
+      "destination": "/blog/ai-saas-tech-stack-solo-founders",
+      "permanent": true
+    },
+    {
+      "source": "/blog-audit-saas-stack-reduce-costs",
+      "destination": "/blog/audit-saas-stack-reduce-costs",
+      "permanent": true
+    },
+    {
+      "source": "/blog-automate-b2b-lead-gen",
+      "destination": "/blog/automate-b2b-lead-gen",
+      "permanent": true
+    },
+    {
+      "source": "/blog-automated-sales-pipeline-examples",
+      "destination": "/blog/automated-sales-pipeline-examples",
+      "permanent": true
+    },
+    {
+      "source": "/blog-b2b-saas-consolidation-replace-bloat",
+      "destination": "/blog/b2b-saas-consolidation-replace-bloat",
+      "permanent": true
+    },
+    {
+      "source": "/blog-best-ai-cold-email-tools",
+      "destination": "/blog/best-ai-cold-email-tools",
+      "permanent": true
+    },
+    {
+      "source": "/blog-best-ai-workflow-tools-agencies",
+      "destination": "/blog/best-ai-workflow-tools-agencies",
+      "permanent": true
+    },
+    {
+      "source": "/blog-best-seo-content-optimization-software",
+      "destination": "/blog/best-seo-content-optimization-software",
+      "permanent": true
+    },
+    {
+      "source": "/blog-build-topical-authority-ai",
+      "destination": "/blog/build-topical-authority-ai",
+      "permanent": true
+    },
+    {
+      "source": "/blog-must-have-marketing-automation-tools-smb",
+      "destination": "/blog/must-have-marketing-automation-tools-smb",
+      "permanent": true
+    },
+    {
+      "source": "/blog-nocode-vs-api-integrations",
+      "destination": "/blog/nocode-vs-api-integrations",
+      "permanent": true
+    },
+    {
+      "source": "/blog-sales-automation-reduce-churn",
+      "destination": "/blog/sales-automation-reduce-churn",
+      "permanent": true
+    },
+    {
+      "source": "/blog-scale-long-form-seo-content",
+      "destination": "/blog/scaling-long-form-seo-content",
+      "permanent": true
+    },
+    {
+      "source": "/blog-setup-b2b-sales-pipeline",
+      "destination": "/blog/setup-b2b-sales-pipeline",
+      "permanent": true
+    }
+  ]
 }
